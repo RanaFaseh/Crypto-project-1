@@ -9,3 +9,4 @@ python-dotenv
 google-generativeai
 pillow>=11.0.0
 plotly
+supabase
